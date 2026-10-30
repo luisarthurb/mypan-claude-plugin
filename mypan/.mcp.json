@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mypan": {
+      "type": "http",
+      "url": "https://csozsmftrmaqpygoarsl.supabase.co/functions/v1/mypan-mcp/mcp"
+    }
+  }
+}

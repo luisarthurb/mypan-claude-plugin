@@ -1,0 +1,11 @@
+{
+  "name": "mypan",
+  "displayName": "MyPan",
+  "version": "1.0.0",
+  "description": "Consulte e cadastre dados da sua padaria ou restaurante no MyPan: estoque, vendas, receitas, fichas técnicas e cardápios B2B e B2C. Toda gravação passa pela sua aprovação no MyPan.",
+  "author": { "name": "MyPan", "url": "https://www.mypan.com.br" },
+  "homepage": "https://www.mypan.com.br/downloads/skills#claude",
+  "privacyPolicyUrl": "https://www.mypan.com.br/privacidade",
+  "icon": "assets/icon.png",
+  "keywords": ["padaria", "restaurante", "estoque", "receitas", "ficha-tecnica", "cardapio"]
+}
