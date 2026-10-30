@@ -26,6 +26,12 @@ de pagamento, receitas, fichas técnicas e cardápios B2B e B2C.
 Toda criação ou alteração é preparada na conversa e só é gravada depois que
 você aprova na página segura do MyPan.
 
+No Claude Code:
+
+```bash
+/plugin install mypan --marketplace luisarthurb/mypan-claude-plugin
+```
+
 ## Dados
 
 O plugin envia ao MyPan apenas as consultas e os cadastros que você pede,
