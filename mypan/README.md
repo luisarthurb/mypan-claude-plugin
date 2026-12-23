@@ -24,7 +24,8 @@ de pagamento, receitas, fichas técnicas e cardápios B2B e B2C.
    ou "cadastra a receita de brioche com os insumos que já existem".
 
 Toda criação ou alteração é preparada na conversa e só é gravada depois que
-você aprova na página segura do MyPan.
+você aprova: na página segura do MyPan ou, se você marcar essa opção ao
+conectar, com um sim na própria conversa.
 
 No Claude Code:
 
